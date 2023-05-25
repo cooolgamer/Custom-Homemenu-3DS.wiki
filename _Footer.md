@@ -1,0 +1,1 @@
+Continue to [Romfs extracting](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Extracting-romfs)
