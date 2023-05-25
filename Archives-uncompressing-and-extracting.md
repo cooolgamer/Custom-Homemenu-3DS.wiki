@@ -16,7 +16,7 @@ The following steps will allow you to extract the images, texts and other stuff 
 
 ## Notes about files format:
 - Bclim: images, can be edited with Kukkii or png2bclim
-- Bclyt: Layout, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases) and an hex editor like[hxd](https://mh-nexus.de/en/downloads.php?product=HxD20)
+- Bclyt: Layout, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases) and an hex editor like [hxd](https://mh-nexus.de/en/downloads.php?product=HxD20)
 - Bclan: Animations, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases)
 
 ## Done! Now you can chose what to do after:
