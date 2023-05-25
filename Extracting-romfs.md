@@ -11,4 +11,4 @@ To edit the homemenu contents, we need to get them. We'll use [Godmode9](https:/
 - Go back to the main menu by pressing B, go to SDCARD and press Y again to paste the folder (press A to confirm)
 - Once it's done, you can turn off by pressing home and "Poweroff system"
 
-Continue to Uncompress and extract the archives
+Continue to [Uncompress and extract the archives](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Archives-uncompressing-and-extracting)
