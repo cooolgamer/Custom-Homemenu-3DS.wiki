@@ -11,5 +11,4 @@ The following guide will allows you to customize the homemenu on your own!
 - [Kuriimu](https://github.com/IcySon55/Kuriimu/releases) (contains Karameru, Kuriimu and Kukkii)
 - [HMRT](https://github.com/schrmh/HMRT) (optional, but faster for uncompress/compress LZ files
 
-## What's next?
-Once you get everything, you can go to the extracting part
+Continue to [romfs extracting](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Extracting-romfs)
