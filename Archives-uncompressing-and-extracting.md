@@ -14,6 +14,11 @@ The following steps will allow you to extract the images, texts and other stuff 
 - Open an archive you like (.LZ file) with Karameru
 - Navigate and right click, select "extract" for what file you want to see/edit. You can right click, select extract on the root folder to extract everything
 
+## Notes about files format:
+- Bclim: images, can be edited with Kukkii or png2bclim
+- Bclyt: Layout, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases) and an hex editor like[hxd](https://mh-nexus.de/en/downloads.php?product=HxD20)
+- Bclan: Animations, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases)
+
 ## Done! Now you can chose what to do after:
 - Continue to [Text editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Text-editing)
 - Continue to [Images editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Images-editing)
