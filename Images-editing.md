@@ -10,4 +10,8 @@
 - Drag and drop the file you want to convert (this work for bclim to png and the other way around) and edit it,
 - When you convert a png to bclim, the bclim will not be overwritten, a new file starting with "new_" will be created.
 
+## Replacing the files after editing
+- Open the archive (.LZ file) with Karameru where you edited the contents
+- Navigate and right click, select "replace" for what file you edited. You can also right click, select replace on folders too to import everything inside this selected folder that matches the archive's folder files name
+
 Once you're done, go to [Compressing and Installing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Compressing-and-installing)
