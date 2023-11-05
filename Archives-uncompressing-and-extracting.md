@@ -22,3 +22,4 @@ The following steps will allow you to extract the images, texts and other stuff 
 ## Done! Now you can chose what to do after:
 - Continue to [Text editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Text-editing)
 - Continue to [Images editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Images-editing)
+- Continue to [Animations editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Animations-editing)
