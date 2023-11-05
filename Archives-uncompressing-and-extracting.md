@@ -19,7 +19,7 @@ The following steps will allow you to extract the images, texts and other stuff 
 - Bclyt: Layout, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases) and a hex editor like [hxd](https://mh-nexus.de/en/downloads.php?product=HxD20) because it doesn't save the layout correctly causing issues,
 - Bclan: Animations, can be edited with [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases).
 
-## Done! Now you can chose what to do after:
+## Done! Now you can choose what to do after:
 - Continue to [Text editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Text-editing)
 - Continue to [Images editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Images-editing)
 - Continue to [Animations editing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Animations-editing)
