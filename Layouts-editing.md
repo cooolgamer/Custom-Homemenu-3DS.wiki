@@ -4,7 +4,7 @@ If you are new, try to edit [texts](https://github.com/cooolgamer/Custom-Homemen
 - You need hexadecimal knownledge and a hex editor like [HxD](https://mh-nexus.de/en/downloads.php)
 - [Switch toolbox](https://github.com/KillzXGaming/Switch-Toolbox/releases), it will be used as a preview and comparison, modifications will be done with hex edit
 - **All values are in little endian**
-- Colors uses the ARGB format
+- Colors uses the RGBA format
 - Animations can override the layout and make the modifications unseen
 - If you don't understand something (like little endian for example), go search up online, you can learn more stuff like that!
 - You are really unlikely to get it to work like you want the first try, keep trying! The more you fail, the more you learn! (This is how I learn all that stuff btw :p)
@@ -47,7 +47,7 @@ Here's a usage example, I want to edit the play coin color in the HUD:
 - open the main file (here, ``Hud.LZ``, decompressed) in switch toolbox, and HudMenu_00.bclyt, then locate the play coin pane
 - Here, it is named P_Coin_00, so search it in the hex edit
 - For this example, it is located at offset 0x544. So, to edit the color, on switch toolbox, you can see that the yellow color is for the white color
-- using the table above, you can see that white is at offset 0x18, starting from the pane name, so 0x544 + 0x18 = 0x55C, here's where you have to edit! (Reminder, it's in the ARGB format, not RGBA!)
+- using the table above, you can see that white is at offset 0x18, starting from the pane name, so 0x544 + 0x18 = 0x55C, here's where you have to edit!
 
 # Next
 Continue to [Compressing and Installing](https://github.com/cooolgamer/Custom-Homemenu-3DS/wiki/Compressing-and-installing)
