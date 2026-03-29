@@ -3,7 +3,7 @@
 The following guide will allows you to customize the homemenu on your own!
 
 ## Prerequites (3DS):
-- A modded 3DS system, if you didn't modded it yet, please follow [this guide](https://3ds.hacks.guide/get-started),
+- A modded 3DS system, if you didn't mod it yet, please follow [this guide](https://3ds.hacks.guide/get-started),
 - [Luma3DS](https://github.com/LumaTeam/Luma3DS/releases) v10.3 or higher,
 - [Godmode9](https://github.com/d0k3/GodMode9/releases).
 
