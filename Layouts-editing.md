@@ -30,17 +30,42 @@ If you are new, try to edit [texts](https://github.com/cooolgamer/Custom-Homemen
 ## Offsets table (for editing colors quicker)
 Here's a table with the corresponding colors:
 
+First:
 | NAME      | OFFSET   | SIZE |
 | --------- | -------- | ---- |
 | Pane name | 0x0      | 0x10 |
-| ?         | 0x10     | 0x4 |
-| Black BG  | 0x14     | 0x4 |
-| White BG  | 0x18     | 0x4 |
-| Tev1      | 0x1C     | 0x4 |
-| Tev2      | 0x20     | 0x4 |
-| Tev3      | 0x24     | 0x4 |
-| Tev4      | 0x28     | 0x4 |
-| Tev5      | 0x2C     | 0x4 |
+| ?         | 0x10     | 0x4  |
+| Black BG  | 0x14     | 0x4  |
+| White BG  | 0x18     | 0x4  |
+| Tev1      | 0x1C     | 0x4  |
+| Tev2      | 0x20     | 0x4  |
+| Tev3      | 0x24     | 0x4  |
+| Tev4      | 0x28     | 0x4  |
+| Tev5      | 0x2C     | 0x4  |
+
+Second:
+|NAME           | OFFSET | SIZE |
+| ------------- | ------ | ---- |
+|Visibility (?) | -0x4   | 0x1  |
+|Transparency   | -0x2   | 0x1  |
+|Elem name      | 0x0    | 0x10 |
+|?              | 0x10   | 0x8  |
+|Translate X    | 0x18   | 0x4  |
+|Translate Y    | 0x1B   | 0x4  |
+|Translate Z    | 0x20   | 0x4  |
+|Rotate X       | 0x24   | 0x4  |
+|Rotate Y       | 0x28   | 0x4  |
+|Rotate Z       | 0x2B   | 0x4  |
+|Scale X        | 0x30   | 0x4  |
+|Scale Y        | 0x34   | 0x4  |
+|Size X         | 0x38   | 0x4  |
+|Size Y         | 0x3B   | 0x4  |
+|Top L color    | 0x40   | 0x4  |
+|Top R color    | 0x44   | 0x4  |
+|Bot L color    | 0x48   | 0x4  |
+|Bot R color    | 0x4B   | 0x4  |
+
+About first and second: the element is present 3 times in the file, the first one is for colors, second is for the coordinates and pane color, then one at the end of the file.
 
 Here's a usage example, I want to edit the play coin color in the HUD:
 - for this, its located in HudMenu_00.bclyt, so open this file in hxd
